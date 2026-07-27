@@ -18,18 +18,24 @@ It is a **verification requirement**, built 2026-07-27:
 - **Address: city/state only.** No street address published — the San Diego street address on file
   appears to be a home address. Verification relies on the D&B record and Google Payments profile,
   not the website.
+- **Singular, not a portfolio.** The site says the company holds **a** pharmaceutical royalty
+  interest (confirmed by Steve 2026-07-27). Don't pluralise it back into sounding like a portfolio.
+- **"develops and publishes consumer mobile applications" is deliberately present tense** even though
+  Asset Vault is currently published on the App Store by Stephen Manogue as an individual. Steve
+  accepted this knowingly on 2026-07-27; it becomes accurate once the Play account exists. If Apple's
+  or Google's verification ever queries it, that's the explanation.
 - **No counterparties or products named.** The royalty business is described generically. CONTEPO /
   fosfomycin, Z1 and Meitheal are **deliberately NOT mentioned** — those agreements may carry
   confidentiality obligations that were not checked. Do not add them without Steve confirming the
   contracts permit public reference.
 - **Mobile applications ARE mentioned**, with a link to getassetvault.app, specifically to help
   Google connect the Play developer account to this website.
-- Explicitly states the company "does not offer securities or solicit investment" — it holds royalty
-  interests, and that line keeps the description clearly outside investment-solicitation framing.
+- Explicitly states the company "does not offer securities or solicit investment" — describing a
+  royalty-holding business without that line can read as investment solicitation.
 
-⚠️ **Confirm the legal name matches the D-U-N-S / D&B record exactly.** The site says
-"Zavante Royalty Corporation". If D&B has a variant ("Corp.", different punctuation), match D&B —
-a name mismatch is a common Google/Apple verification failure.
+✅ **Legal name CONFIRMED 2026-07-27:** "Zavante Royalty Corporation" is the correct listing on the
+D&B website. Use this exact form in Play Console and the Google Payments profile — a name mismatch is
+a common Google/Apple verification failure.
 
 ## Files
 
