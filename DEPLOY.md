@@ -33,6 +33,13 @@ It is a **verification requirement**, built 2026-07-27:
 - Explicitly states the company "does not offer securities or solicit investment" — describing a
   royalty-holding business without that line can read as investment solicitation.
 
+🔴 **BEFORE PUBLISHING: create `info@zavanteroyaltycorporation.com`.** The site's only published
+contact is `info@` (chosen 2026-07-27 so Steve's personal address isn't on a public page). In Google
+Workspace add it as an **alias** on the existing `smanogue@` mailbox — aliases are free and do NOT
+consume a paid seat; creating a new *user* would. **A bouncing contact address is worse than none** —
+if a Google or Apple verifier emails it and it fails, that's an active negative signal. Send a test
+message to `info@` and confirm delivery before submitting for verification.
+
 ✅ **Legal name CONFIRMED 2026-07-27:** "Zavante Royalty Corporation" is the correct listing on the
 D&B website. Use this exact form in Play Console and the Google Payments profile — a name mismatch is
 a common Google/Apple verification failure.
