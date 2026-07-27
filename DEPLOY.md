@@ -77,6 +77,13 @@ Then set the custom domain to `zavanteroyaltycorporation.com` and, once availabl
 The domain's nameservers are `ns-cloud-b1..b4.googledomains.com`, i.e. **Google Cloud DNS** — a
 different console from getassetvault.app, which is on Cloudflare.
 
+🔴 **NEVER DELETE the CNAME `w4cwxzkv5767` → `gv-l6gcmv7mt3pcfv.dv.googlehosted.com`.** It looks like
+junk but it is Google's domain-verification token and it is LOAD-BEARING for three things at once:
+(1) Google Workspace domain verification (i.e. email), (2) **Google Search Console** site verification,
+and (3) **Play Console organization website verification**, which sits downstream of Search Console.
+Confirmed 2026-07-27: this CNAME alone verified the domain in Search Console — no
+`google-site-verification` TXT record was ever needed. Deleting it silently un-verifies all three.
+
 🔴 **DO NOT touch the MX or TXT records.** `zavanteroyaltycorporation.com` runs **Google Workspace
 email** (`aspmx.l.google.com` etc., plus an SPF TXT record). Steve's business address
 `smanogue@zavanteroyaltycorporation.com` depends on them. As of 2026-07-27 the apex had **no A
